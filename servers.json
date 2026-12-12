@@ -64,7 +64,8 @@
       "sf"
     ],
     "voice_channels": [
-      "General Voice"
+      "General Voice",
+      "VoiceChat"
     ],
     "voice_users": {},
     "member_roles": {
@@ -84,6 +85,12 @@
           "sf"
         ],
         "voice": []
+      },
+      "nez": {
+        "text": [],
+        "voice": [
+          "VoiceChat"
+        ]
       }
     }
   }
