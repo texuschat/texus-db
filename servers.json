@@ -17,5 +17,36 @@
       "chat",
       "gaming"
     ]
+  },
+  {
+    "id": "srv_3_zx1s",
+    "name": "Texus",
+    "code": "TE",
+    "invite": "TX-IUHQ65",
+    "owner": "Teoxy",
+    "members": [
+      "Teoxy"
+    ],
+    "roles": [
+      {
+        "name": "Owner",
+        "color": "#10b981"
+      },
+      {
+        "name": "Member",
+        "color": "#38bdf8"
+      }
+    ],
+    "categories": [
+      "Glavno"
+    ],
+    "channels": [
+      "general",
+      "chat"
+    ],
+    "voice_channels": [
+      "General Voice"
+    ],
+    "voice_users": {}
   }
 ]
