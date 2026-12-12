@@ -47,6 +47,8 @@
     "voice_channels": [
       "General Voice"
     ],
-    "voice_users": {}
+    "voice_users": {
+      "Teoxy": "General Voice"
+    }
   }
 ]
