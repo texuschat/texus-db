@@ -32,6 +32,17 @@
       {
         "name": "ad",
         "color": "#a855f7ads"
+      },
+      {
+        "name": "Owner",
+        "color": "#10b981",
+        "permissions": [
+          "admin",
+          "manage_channels",
+          "manage_roles",
+          "kick_members",
+          "send_messages"
+        ]
       }
     ],
     "categories": [
