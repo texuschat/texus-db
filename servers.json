@@ -63,7 +63,12 @@
     "voice_channels": [
       "General Voice"
     ],
-    "voice_users": {},
+    "voice_users": {
+      "Teoxy": {
+        "channel": "General Voice",
+        "muted": false
+      }
+    },
     "member_roles": {}
   }
 ]
