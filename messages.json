@@ -159,5 +159,15 @@
     "user": "Teoxy1",
     "text": "ad",
     "time": "13:33"
+  },
+  {
+    "type": "server",
+    "server": "Texus",
+    "category": "nez",
+    "channel": "general",
+    "room_id": "Texus::nez::general",
+    "user": "Teoxy1",
+    "text": "sdfsf",
+    "time": "13:39"
   }
 ]
