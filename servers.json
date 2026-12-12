@@ -53,11 +53,6 @@
     "voice_channels": [
       "General Voice"
     ],
-    "voice_users": {
-      "Teoxy1": {
-        "channel": "General Voice",
-        "muted": false
-      }
-    }
+    "voice_users": {}
   }
 ]
