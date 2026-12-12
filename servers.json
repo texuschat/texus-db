@@ -1,3 +1,21 @@
 [
-  { "name": "Texus Main", "code": "TM", "channels": ["general", "chat", "gaming", "programiranje"] }
+  {
+    "name": "Texus Main",
+    "code": "TM",
+    "channels": [
+      "general",
+      "chat",
+      "gaming",
+      "programiranje"
+    ]
+  },
+  {
+    "name": "tugj",
+    "code": "TU",
+    "channels": [
+      "general",
+      "chat",
+      "gaming"
+    ]
+  }
 ]
