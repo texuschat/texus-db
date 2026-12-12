@@ -60,7 +60,8 @@
     "channels": [
       "general",
       "chat",
-      "gaming"
+      "gaming",
+      "sf"
     ],
     "voice_channels": [
       "General Voice"
@@ -75,6 +76,12 @@
       "Glavno": {
         "text": [
           "gaming"
+        ],
+        "voice": []
+      },
+      "NEZZZ": {
+        "text": [
+          "sf"
         ],
         "voice": []
       }
