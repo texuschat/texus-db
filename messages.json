@@ -99,5 +99,13 @@
     "user": "Teoxy1",
     "text": "yo evo me",
     "time": "13:14"
+  },
+  {
+    "type": "server",
+    "server": "Texus",
+    "channel": "general",
+    "user": "Teoxy1",
+    "text": "gf",
+    "time": "13:15"
   }
 ]
