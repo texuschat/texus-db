@@ -179,5 +179,15 @@
     "user": "Teoxy1",
     "text": "sfsfs",
     "time": "13:39"
+  },
+  {
+    "type": "server",
+    "server": "Texus",
+    "category": "nez",
+    "channel": "chat",
+    "room_id": "Texus::nez::chat",
+    "user": "Teoxy1",
+    "text": "fs",
+    "time": "13:39"
   }
 ]
