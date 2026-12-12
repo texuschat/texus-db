@@ -30,10 +30,6 @@
     ],
     "roles": [
       {
-        "name": "Owner",
-        "color": "#10b981"
-      },
-      {
         "name": "ad",
         "color": "#a855f7ads"
       }
