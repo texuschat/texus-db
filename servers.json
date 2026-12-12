@@ -69,6 +69,10 @@
         "muted": false
       }
     },
-    "member_roles": {}
+    "member_roles": {
+      "Teoxy1": [
+        "Owner"
+      ]
+    }
   }
 ]
