@@ -3,7 +3,10 @@
     "username": "Teoxy",
     "password": "28012015Tteoxy",
     "status": "Online",
-    "joined": "12.12.2026"
+    "joined": "12.12.2026",
+    "incoming_requests": [
+      "Teoxy1"
+    ]
   },
   "mateo.rukavina10@gmail.com": {
     "username": "Teoxy1",
@@ -14,7 +17,9 @@
     "avatar_path": "",
     "friends": [],
     "incoming_requests": [],
-    "outgoing_requests": [],
+    "outgoing_requests": [
+      "Teoxy"
+    ],
     "joined": "12.12.2026"
   }
 }
