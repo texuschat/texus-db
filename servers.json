@@ -64,12 +64,7 @@
     "voice_channels": [
       "General Voice"
     ],
-    "voice_users": {
-      "Teoxy": {
-        "channel": "General Voice",
-        "muted": false
-      }
-    },
+    "voice_users": {},
     "member_roles": {
       "Teoxy1": [
         "Owner"
