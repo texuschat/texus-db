@@ -115,5 +115,13 @@
     "user": "Teoxy1",
     "text": "tzu",
     "time": "13:23"
+  },
+  {
+    "type": "server",
+    "server": "Texus",
+    "channel": "chat",
+    "user": "Teoxy1",
+    "text": "f",
+    "time": "13:23"
   }
 ]
