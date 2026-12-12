@@ -4,7 +4,8 @@
     "password": "28012015Tteoxy",
     "status": "Online",
     "joined": "12.12.2026",
-    "incoming_requests": [
+    "incoming_requests": [],
+    "friends": [
       "Teoxy1"
     ]
   },
@@ -15,11 +16,11 @@
     "banner_color": "#10b981",
     "banner_path": "",
     "avatar_path": "",
-    "friends": [],
-    "incoming_requests": [],
-    "outgoing_requests": [
+    "friends": [
       "Teoxy"
     ],
+    "incoming_requests": [],
+    "outgoing_requests": [],
     "joined": "12.12.2026"
   }
 }
