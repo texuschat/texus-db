@@ -77,5 +77,12 @@
     "user": "Teoxy",
     "text": "dad",
     "time": "13:13"
+  },
+  {
+    "type": "dm",
+    "dm_pair": "Teoxy__Teoxy1",
+    "user": "Teoxy",
+    "text": "@teoxy1",
+    "time": "13:14"
   }
 ]
