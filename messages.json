@@ -259,5 +259,15 @@
     "user": "Teoxy1",
     "text": "dsgd",
     "time": "13:40"
+  },
+  {
+    "type": "server",
+    "server": "Texus",
+    "category": "nez",
+    "channel": "chat",
+    "room_id": "Texus::nez::chat",
+    "user": "Teoxy1",
+    "text": "e da kako si",
+    "time": "13:40"
   }
 ]
