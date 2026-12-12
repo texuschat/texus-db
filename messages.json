@@ -444,5 +444,16 @@
     "text": "[Sticker: 😎 CHILL]",
     "sticker": "😎 CHILL",
     "time": "16:39"
+  },
+  {
+    "type": "server",
+    "server": "Texus",
+    "category": "Glavno",
+    "channel": "general",
+    "room_id": "Texus::Glavno::general",
+    "user": "Teoxy1",
+    "text": "hzbbgh",
+    "sticker": "",
+    "time": "17:25"
   }
 ]
