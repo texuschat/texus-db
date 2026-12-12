@@ -380,5 +380,13 @@
     "user": "Teoxy1",
     "text": "adad",
     "time": "15:26"
+  },
+  {
+    "type": "dm",
+    "dm_pair": "Teoxy__Teoxy1",
+    "user": "Teoxy",
+    "text": "[Sticker: 💚 GG LOVE]",
+    "sticker": "💚 GG LOVE",
+    "time": "16:13"
   }
 ]
