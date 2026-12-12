@@ -47,5 +47,12 @@
     "user": "Teoxy1",
     "text": "dap vidi se",
     "time": "12:53"
+  },
+  {
+    "type": "dm",
+    "dm_pair": "Teoxy__Teoxy1",
+    "user": "Teoxy",
+    "text": "sf",
+    "time": "13:03"
   }
 ]
