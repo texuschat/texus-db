@@ -199,5 +199,15 @@
     "user": "Teoxy1",
     "text": "sf",
     "time": "13:39"
+  },
+  {
+    "type": "server",
+    "server": "Texus",
+    "category": "Glavno",
+    "channel": "chat",
+    "room_id": "Texus::Glavno::chat",
+    "user": "Teoxy1",
+    "text": "fs",
+    "time": "13:39"
   }
 ]
