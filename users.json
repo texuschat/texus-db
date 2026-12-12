@@ -4,5 +4,17 @@
     "password": "28012015Tteoxy",
     "status": "Online",
     "joined": "12.12.2026"
+  },
+  "mateo.rukavina10@gmail.com": {
+    "username": "Teoxy1",
+    "password": "28012015Tteoxy",
+    "bio": "Novi Texus član.",
+    "banner_color": "#10b981",
+    "banner_path": "",
+    "avatar_path": "",
+    "friends": [],
+    "incoming_requests": [],
+    "outgoing_requests": [],
+    "joined": "12.12.2026"
   }
 }
