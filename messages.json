@@ -91,5 +91,13 @@
     "user": "Teoxy",
     "text": "dad",
     "time": "13:14"
+  },
+  {
+    "type": "server",
+    "server": "Texus",
+    "channel": "chat",
+    "user": "Teoxy1",
+    "text": "yo evo me",
+    "time": "13:14"
   }
 ]
