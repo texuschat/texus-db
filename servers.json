@@ -43,6 +43,13 @@
           "kick_members",
           "send_messages"
         ]
+      },
+      {
+        "name": "jfgj",
+        "color": "#10b981",
+        "permissions": [
+          "send_messages"
+        ]
       }
     ],
     "categories": [
