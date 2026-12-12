@@ -59,7 +59,8 @@
     ],
     "channels": [
       "general",
-      "chat"
+      "chat",
+      "gaming"
     ],
     "voice_channels": [
       "General Voice"
@@ -69,6 +70,14 @@
       "Teoxy1": [
         "Owner"
       ]
+    },
+    "category_channels": {
+      "Glavno": {
+        "text": [
+          "gaming"
+        ],
+        "voice": []
+      }
     }
   }
 ]
