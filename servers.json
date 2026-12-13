@@ -70,7 +70,7 @@
     "voice_users": {
       "Teoxy1": {
         "channel": "VoiceChat",
-        "muted": true
+        "muted": false
       }
     },
     "member_roles": {
